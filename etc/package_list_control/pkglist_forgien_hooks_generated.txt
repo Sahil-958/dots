@@ -8,6 +8,7 @@ kgamma
 krokiet-bin
 kwin-scripts-krohnkite-git
 materialgram-bin
+morphe-desktop
 paru
 prowlarr-bin
 stenmark
